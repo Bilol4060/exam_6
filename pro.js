@@ -1,0 +1,272 @@
+export let laptops = [
+  {
+    id: 1,
+    name: "MacBook Air M2",
+    brand: "Apple",
+    price: 1200,
+    img: "https://zetrix.uz/wp-content/uploads/2024/03/733.jpg",
+    alt: "MacBook Air M2 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "13.6 inch",
+    battery: "18 hours",
+    next_model: [
+      { id: 2, name: "MacBook Pro 14" }
+    ]
+  },
+  {
+    id: 2,
+    name: "MacBook Pro 14",
+    brand: "Apple",
+    price: 2200,
+    img: "https://maxcom.uz/storage/product/h6FpZf3ZLCGuuRuRxuvxt4Dq5MOsGUMLPUJvFgcF.png",
+    alt: "MacBook Pro 14 logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "14 inch",
+    battery: "17 hours",
+    next_model: null
+  },
+  {
+    id: 3,
+    name: "ThinkPad X1 Carbon",
+    brand: "Lenovo",
+    price: 1500,
+    img: "https://pcmarket.uz/wp-content/uploads/2025/09/fcd70qdguca5etsxhgazpeezkoam7p488088.png",
+    alt: "ThinkPad X1 Carbon logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "14 inch",
+    battery: "15 hours",
+    next_model: [
+      { id: 4, name: "ThinkPad T14" }
+    ]
+  },
+  {
+    id: 4,
+    name: "ThinkPad T14",
+    brand: "Lenovo",
+    price: 1300,
+    img: "https://m.media-amazon.com/images/I/71CUP80TyEL.jpg",
+    alt: "ThinkPad T14 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "14 inch",
+    battery: "12 hours",
+    next_model: null
+  },
+  {
+    id: 5,
+    name: "XPS 13",
+    brand: "Dell",
+    price: 1400,
+    img: "https://cdn.mos.cms.futurecdn.net/g9D5kNki8a7LSLyVkfh8LD-1200-80.jpg",
+    alt: "XPS 13 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "13.3 inch",
+    battery: "12 hours",
+    next_model: [
+      { id: 6, name: "XPS 15" }
+    ]
+  },
+  {
+    id: 6,
+    name: "XPS 15",
+    brand: "Dell",
+    price: 1800,
+    img: "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-15-9530/media-gallery/touch-black/notebook-xps-15-9530-t-black-gallery-1.psd?chrss=full&fmt=pjpg&hei=2323&imwidth=5000&pscan=auto&qlt=100%2C1&resMode=sharp2&scl=1&size=3778%2C2323&wid=3778",
+    alt: "XPS 15 logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "10 hours",
+    next_model: null
+  },
+  {
+    id: 7,
+    name: "Inspiron 15",
+    brand: "Dell",
+    price: 900,
+    img: "https://i5.walmartimages.com/seo/Dell-Inspiron-15-6-FHD-Touch-Laptop-AMD-Ryzen-5-8GB-RAM-256-GB-SSD-Black_c761828d-f59d-4d87-a380-33740e087477.12423ff52be2c3671d251794ff0afca0.jpeg",
+    alt: "Inspiron 15 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "8 hours",
+    next_model: null
+  },
+  {
+    id: 8,
+    name: "Legion 5",
+    brand: "Lenovo",
+    price: 1200,
+    img: "https://m.media-amazon.com/images/I/51OXdEFdzRL._AC_UF894,1000_QL80_.jpg",
+    alt: "Legion 5 logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "6 hours",
+    next_model: null
+  },
+  {
+    id: 9,
+    name: "ROG Zephyrus G14",
+    brand: "Asus",
+    price: 1600,
+    img: "https://dlcdnwebimgs.asus.com/gain/E0275281-F18B-42C3-A025-3331C35A888F",
+    alt: "ROG Zephyrus G14 logo",
+    ram: "16 GB",
+    storage: "1 TB SSD",
+    screen_size: "14 inch",
+    battery: "10 hours",
+    next_model: [
+      { id: 10, name: "ROG Strix G15" }
+    ]
+  },
+  {
+    id: 10,
+    name: "ROG Strix G15",
+    brand: "Asus",
+    price: 1500,
+    img: "https://m.media-amazon.com/images/I/81Cm1VMdxrL._AC_UF894,1000_QL80_.jpg",
+    alt: "ROG Strix G15 logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "8 hours",
+    next_model: null
+  },
+  {
+    id: 11,
+    name: "VivoBook S15",
+    brand: "Asus",
+    price: 900,
+    img: "https://m.media-amazon.com/images/I/71oaZyun9jL.jpg",
+    alt: "VivoBook S15 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "7 hours",
+    next_model: null
+  },
+  {
+    id: 12,
+    name: "Pavilion 14",
+    brand: "HP",
+    price: 950,
+    img: "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEBUQEBIVFRUVFRUYFRUVEBcVFRYXFRUXFhUVFxUYHSggGBolGxYVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGxAQGi0mHyArKzcuLS0zMi8rKzAtNzcvMzEvLSsvKzIrKystLS0rLSsvLS0rLSstLS0tLS0tLS0tLf/AABEIAMoA+QMBIgACEQEDEQH/xAAcAAABBAMBAAAAAAAAAAAAAAAAAQIDBwQFBgj/xABSEAABAwEEAwoICwQIBQUAAAABAAIRAwQSITEFQZEGEyJRYXGBodHSBxQXMlJTVLEVFiNCcpKToqPBwzaClPAzQ0Ris+Hi8TVjc7TCRWSDssT/xAAaAQEAAwEBAQAAAAAAAAAAAAAAAQMEAgUG/8QALxEBAAIBAgQFAgYCAwAAAAAAAAECAwQREyExMgUSQVHwodEiYXGBkeEV8RQjUv/aAAwDAQACEQMRAD8AvFCEIBCEIOZ0ru8sFnrPoVqxFRhAcBTe6CQDEgRkQsbyl6M9efsandVaaf0U206bttN7nNAN6WxMhtJsYg4cIp43EUfW1fud1d1x2tG8K7ZK1naVk+UrRnrz9jU7qXyk6M9oP2NTuqtxuIo+tq/c7qcNxFH1tX7ndXXBsjjUWN5SNGe0H7Gp3UvlH0Z7R+DU7qrobh6Prav3O6nDcNR9bV2s7qjhWONVYflG0Z7R+DU7qXyjaN9o/Bqd1V8NwtH1tX7ndThuDo+trbWd1OFZPFq7/wAo2jfaPwandR5RdG+0fg1O6uC+IVD1tb7ndS/EGh62ttZ3U4Vji1d55RdG+0fg1O6jyjaM9o/Cqd1cJ8QaHrq21ncSHcBQmd9rbWd1OFY4tXeeUXRvtH4NTuo8oujfaPwandXB/EKh62t9zupp3B0fW1fud1OFY4tXfeUbRvtH4NTuo8o2jfaPwandVfncJR9bV+53U07hqPrav3O6nCsji1WD5RtGe0fg1O6jyj6M9o/Bqd1V4dw9H1tX7ndTTuIo+tq/c7qnhWONVYnlI0Z7QfsandR5SdGe0H7Gp3VXJ3E0fW1fud1NO4qj62r9zupwbHGosfylaM9oP2NTupPKXoz15+xqd1VudxVH1tX7ndTTuKo+tq/c7qcGxx6LLpeEnRrnBormXEATSeBJMDEjBdcvNundCsstShce5195m9GFx1OIgD0ivSIVdqzWdpWVtFo3gqEIUJCEIQCEIQCEIQUo7/j1u5j+gt8AtB/6/b+Y/oroQFrxdrHm7wAngIATmhWK9gApGtStapGhQnYjWqRrU5rVI1qh0YGJwapQ1PDFG5shuqKvVawS4x7zzDWsXSGl2swZBPpfNHN6RXP2itUqEkkjlzdsyaFuwaK1+duUMOfW1pypzn6NnbdNtbxN58XbBkta7dE75oeR/wBHDqWN4pHE3lOLturohY9axszdJ5SQeterj0uniNtt3nTqckzvNpbaz7pWzFVpb/eDSNrTjsJW5pva9ocwhwORBkLhKlFnzeox+adozSjrO+8Jcwn5RmvimPS5eg6lVqPDaWr5sXKfb3a8Gsnfa/R3DmphClpva9oe0y1wBBGsHEFNc1eI9LZCQmkKUhMIRzsjITSFIQmkKUOO3eefZfpVPfRV/BUD4QPPsv0qnvoq/gseXvbcPZBUIQq1oQhCAQhCAQhCCk2f8ft/M730V0gC5ql+0Fv5ne+iuoAWrF2smXuDWqRoSAJ7QrHGxWhTNamsCmAUJK1qKlZrSA4iSQANZJMCAtTbdMZso48bonDkH5/7rmbLbXPtdME4itSgE4kb4Jdyn3e7fh0F71m1uUR/LFk1tYt5Kc/z9P7d1aDaR/R2VzuU1KY6r35rDtdlt1Rt00YGsBzBPITfOC6+8dQGvPnzy6M0t93EzZ/ksVNR5OlI+v3a8mli8bTefp9nBs3PWjN1Ik/TZ3sOhMq6KtYwbZj9pSHVeVgitxsaen/Sl33/AJbdv+lX/wCRy+tY+fuz/wCLw/8Aqfn7KzfoS2HOyn7Sl+T1h1tzNvBBZQcQcwatKR0l+IVr78PVt2/6Ub+PVt2/6VbHi2aOlI+v3THheGPWfn7KYtW5DSAqzSsxuEAxvtIXTjLcX8k9KwNK2d9FzW1W3Xg3HtkHNocMQSDgesK9X1dVxo5Z/wAlR/hCtE6UfSGpzXHndTpgDY2elbtF4jkz38t4jp89Veo0dKViat7uGthdTqUCZNJ3B+i4n/yDj+8ujcFxPg8qXrTXjK6f8QAe4runBefroiM9tmjDv5I3Y7mqMhTuCYQsjvZCQmkKQhNIUocT4RPOsv0qvvpK/wAKgPCRnZvpVf0l6AWTL3NmHsgIQhVrAhCEAhCEAhCEFJUP2ht/M730V1QXK2b9odIczvfQXVgLVi7WbL3HAKRoTWhStC7cHtC5zTGli+G0zwRnLcH8+M3eRdIXBoLnEAASSTAAXJ1XU6j3b3IbOGo7OLNb/D6Vm02tHT+P9sGvvNaRET16/PZpKtocXhtzFxgEAgDpDsFtLFoprq1Fz3EubWpOacAcHtN0nNwnjxWSzRzJDiThyjsWVRqMZVpAACalMYnHF4Xq5s29dqezy8dtrRt7u40o+6wHejVl7RdAmJkXsuj97GBJC6QtG80XPZTdUuDCmwcI8jQAoNO2406YLKO/uvAb3eaCBDjexB1gDncn6Vtdyi6o2nv0RDGlsulwGF4xhn0L5iOsPp+fOUrrSd63y46bgdveTpIm5jr1JaNoLqYfdIJbNwxeBibvOmVXjerxaDwJDDBk3ZDRy6kllqNdSa661ocAS3DAkAlp5VG077rImOm3P3Lo+0uq0w91N1MkngOzEGOIc6Sw2g1WkupluMQ4OxAgg8Jo5MpE5E5pbA8Fk3WsOMtBGHETHIElgrXmmWBkOOAcDP8Aew6diTaPbqmazMzMdISUKkyLhaGkgTdxxxcLpOBwOOOOQVDeEGrc0tbH671MM+kaFPHoGOzjV42S03nVBci7rA87hPwxAk8EHWOHmqM3e2SpX05Xo0hee99JtNvK6jTkmNWsnUGk6lt0U+TLP6fZRk/FR03gosRFCrXI897WN5RTBJP1nkfurtnhYNhNlsdGnZt/ot3tobw6zGFxzc6CcyST0rOZUa8XmODhxtcHDaFVltN7TefVxERHJC4JhCmeFEQuBGQmEKUphRDhfCZ/Zuer+kvQC8/+E/8As30qv6S9ALLl7mrF2hCEKtYEIQgEIQgEIQgpGy/tFpDmd+guuaFyFj/aPSHM79BdiFpxdrNk7j2hSNCY1StVjlz26Ss4vFPJoAMTF48Z44/JaCz2d7at8uAbEECSTxcy67dJYi+lfaJdTk4Zlvzh7j0Ll6Ylt9xDW+kdfMNa93RWrfDG3p8+rwtb56ZJiek/PoktVvujBaSyW4utlnk/2ij/AIjVkWzSlBmTL546mX1B+awNHbpi612emKVOHWiiPMAiarRIW+22PHPL0cabHa14mIXTpq0vp0w6kxr3Xoh2UXXHDEYkgAcrsYEkJpy01aVBzrPTY+pLQ1j3hjTLgHSSRk2T0LOq1IxgnGMBPTA1KNleTF1452EDaV8bs+ng2nX+Ra94aHXQSA4Xb8YtDjh50hOpVA6nehuUkBwLQYxF7LpU6RNvzRtzYmiK7qlJr6jG03GbzWPDwMT84Z4Y9K1+5XSNor0nPtVBtB4fAayoHgtutN4kE6y4dC3SCVHT1dVjaNuv5sey1y59RpYG3XQCHNN7PGBlzFefvCbWI0xaw0kSaYMEiQbPTBBjMEal6JK87+EymPhe1EjN1OAM3fIU8ORv88i1aXeb8vZXflVzlnMa4HJlzcvQtpYNJOpuD6TnMcPnNdB5uUci1HiVZ2JAHEMgBxBAY5hhwI921evjyTHKY5Md6RPSea3NzO7JtYtpWiGvODXjBrjqBHzSdh5F1TgqLsjpVu7k9ImvZWueZewljjrJbBBPKWlvTKy6zTVpEZKdJMWSZnyy2ZTSFI4JhWBc4Lwo/wBl+lW/SXoBef8AwqZWX6VX9JegFly9zTj7QhCFWsCEIQCEIQCEIQUhYv2k0hzO/wDzrsguNsX7SaQ5ne6zrswtOLtZ8nce1StUbVDpR5FF5HF1SJ6pVta+a0V91V7eWs29oa7Tu6AUhdp4uOR/PkHLr1ca4K32xzjLjJ93IBqWw0iS5xds6FobaSF9bpNNjw0/DHN89bLfPk/FLW22oSp9zmj3m1WapGHjFA9AqsMrErGVYm58UmupX3NbNWkGzm519sAAZ/kudRMeW0y18WcXlisdZWLp+z1H02tpWnxZ2+NO+XA+8ADNOCRnnP8AdyKmqHE/LAY5YYYnDPH/ACU9sGAimH8IYEjg58LHi/NNc54Ju0xz34nHmXxvq+g9N0lBwLRDr3LIPLqS1MjjGBx4uVFJ7iOE2OLGUVMjhOBw4+TFSiGEHi62a4y84kcLHztXLtUlNzS6BVJPFfaeqJUdJz7jTvF3PglwBbBw82RBgFZNKo8mHNjlD5/ILmHUxtySwqC8I1tazStpayneeXU5c48EfI04wGJw5Qr+VM7r9Dh+lLTUOt1Pqo0x+S9Hw2k2yzEe32Y9ZkrTHvb3cG+02h3z7vI1ob+U9awjb6ocWVXXxxOaPeMQV2Nqr2SkIfVpjkHCOxsrk9L0w6oKlI3qZycARjxEEAj3L0dTSK7eWebJpsnn612j9GZYgNWXWOQqzPB007xVOo1oHRTZPXh0KstG0XktZTaXPeQGtGZJV06B0YLNZ2UZktEuPG9xlx29QCo1eX/pik9ZW46fjmzMKYQpCmleW0K/8KuVl+lW/SXoBef/AAr5WX6VX9JegFmy9zTj7QhCFW7CEIQCEIQCEIQUfY/2l0h9E+6zrtQuE+GrLY90mkKtsJFMgtBFNz+EW0CMGAnJpxXUeUfQvrHfwtbuq6l4iFV6zMtu1SATgclpfKRob1j/AOFrd1KPCTob1j/4Wt3V3xIceSWl3Q6KdQJqNBdROess5DycR6OfmLbRDhIxCsF3hJ0MQQajiCIINkrEEHMEXVrPjZueHmtz/wDZ1u6vZ03jEUrtkjeXm5fDN7ebHOyrbQ264gro9DVt8rWB3o1mtP0r7e6Cuoq7pNzrsTTaeexVu6hm6Xc8MBTAgyIsdbOInzc4XVvFsU7xtP0X/wDDtynfnCwtL22rSp36VB9d14C4wgECCS6TzAc7hkJIyzUdMXH5xPBjPPzphVq3dXoEaj/C1+xOq7sdCXYZnIm9ZbTEfOybnC8WPJ6z8/lunf0hZcHl2Ig8uxVcd1uhgZaAZcJBs1pHAxmCG+dEYHDA44iFduk0Q4Oe1ktDgb3ilpIDRneIZAOLe0TIb09/n8m0+yzyDy7EmPLsVXVt1mhiCGgecIvWW0EXfnSLuBzjPrwZZt1GhQ9++Bt2RvYbZLReA135bE5ZLmJrPz+081qNJ4iMeLPlVI+ECnUfpK0tlxbLIbJuj5JmrJdKN1+ghkD/AAtfuqG0bptz78H0w4HMGx1iDzy1bNJqsentNuvL57qM2K2SNo5c1O2mmX1d7GTTjz8S3mj9HVbQ8WWysvuEF5mGUxqL3avfhgrBbp3c4DIotBOZ8Sq91bLRW7PQFmBFAb2HEF1yxVmyRlMNxzO1dTr4iJmsc7epODfbfpB25XclTsYvuO+VyIdUiA0a20xqHLmepb4rW+UjQ3rH/wALX7qTyj6G9Y/+Fr91Y5zead5dxjlsCmla5/hG0PqqOGBibHXOOo5DDkUTvCJonH5XDUPE7QD52t0H5uqM1HEg4cuV8LOVl+nV/SV/rzr4Sd0ljtgsosjrzqb6l/5KozB5p3PPaJ805L0UqLzvO66kbRsEIQuXQQhCAQhCAQhI4wJQeW/Ci8DTNsk/1rf8KmuYFUcY2r0NujsllfaHvuUnF0STSbJMAYkjE4LW/BVD1NH7JnYgo1tQakt5XS7c/ZHOLn0KLsAALrAABOUayT1BHxcsXstD7iCl7yW8ro+Ldj9kofcSjc3Y/Y6G1iCl7yW8roG5ux+x0PrM7UvxasfsdD6zO1BS15LeV0/FqyexWf67O1A3M2T2Kz/XZ2oKWvLcWPTjWURTLHFzWuAhwDDecXC+IkjhOka8MsVaI3M2T2Kz/XZ2oO5myexWf67O1BSt5LeV0nczZPYrP9dnaj4tWT2Kz/XZ2oKVvIvK6fi3ZPYrP9dnakO5ux+xUPrM7UFLXkXldB3N2P2Oh9ZiT4uWP2OhtYgpe8kvK6Pi7Y/ZKG1iQ7nbF7JR+6gpcvTd+HH1q6XbnLJg5tnotLSDIaw84I4iCR0qcaKoepo/ZM7EFI0Kgvtx+c3X/eC9kqq7Jo2y7429SogXhPyTMp5laFGoHNBBkHWgkQhCAQhCAQhCAWPa3cGFkLBrulBxGkLN8qZyz19GI5YWJWEFt3WeEcThltxGwrpNI0nAEw2HHM1HMdwSREBp1zjOtadzSSMG4f8AMnkzLJQY1Ok0C6MhxE4Yzko7OwkB7sHRBBkcWE84JUtmaReZgSDLnXiBJh3onj96WsMGvwLWnK+TJkAGburHVrUCOrSBcGxwYJOBiSHAc0R95TObgS3F0cHM46p5JU4BBGABOU1XHlyuxrUdmZDTTgG5m6+QDxfNOodSCOz0QGtEZhstN4RhjznIdCBSmo4kEQAA6HYiA7Pnc8Ke0SCKpiG4XQ48TgcbvNq+ap30XEOZDQXgz8o50Xpxi51SMkGDaqE0y1rZmZAvEYAkdYasksbe188unPi4lJQJgshvAxJLyPnOJPmHWHJK0sdvxunAtgOOqTmW8TXYQgxbPR88EXQHugQ4AgABp2AY8idWpcJpaCeM8IxBaBjzPes+rRceAbokg/0jnHA3sAWcTTrTLLeIDAB8mA0nfHAG6S2YucdM/wAlBiVKIhwicAR52LhiCRzgJtGnwQSIIkAG8IAcQPugLKe003Oqm6Q8xAccLrJzu44MdqTrVZ3PBpG6Ccf6RzjjOq4PegwTRAqEAG44STDvPJMk9AG0IrUhg4DhAgNi8YBIaeolZrahcXGALhIM1SMiRPmZSDs5FDUpmmSSARUcBg8iC4uOd3iOeHmoIGUm3ReEFwBIxGMTjxmVFSZwi0jgtuhhg5QcAeQXRtWfaLK510Q1t1wI4ZdlkILRhMbE2jULputHBN0g1CIIg5XOXq5EGvrsAALRJLheGLpAkmOXPanvotkHCQTGJ6SpRTNIQQDfdAhxEXrrQ2bvN/IS1aLnOa6GgtPpE8UjzRqkdKCDewZkZ5wXScIUVmYC2CBLSW6xgIiBxYx0LOdeHzWj/wCQ9xQAEVJgfKCAA84luIN67hhe1fOQKyzAvaRrzzOURif5wXe6KMMA5FzWjqLnCA1uYP8ASuc7g5wCzExIz1rorMYAhSNkhI0yJSoBCEIBCEII67oCwK9QASSBkJJgSTAk85Cnr1JKwbRbabHAVSYIP9W54OqDdaeXPkQYltpNAhtUkAYTaBxYDIrUVKQnzz9YLZ2rSFmh10Bxg3W+LubjqElscWOC01B1IMhxl2MnenHEYT5vJPSgZaGtY1zwTJicZ14mOQEnoT3UQQA7GfO4YABiD7ymV6jC5l3BoMuIYRlECIkgi91J7Ht3yS9tyIDPFnTOGN+OfCEC03TVc0uMAcYmYaZnih3UnvY1rXOaSHEgefMlzoaTHK9MsVamLxqa3Egb25wAPCAEAjC9H7qy2WmiDP6D/fdQRspNext43pAJG+ABstj3OKc101bl83bsk3h5wIkTzOZ1ptStTNRjh5g875N2JId827J81uMfOWYLZZ8tX/Qf3UGPUptax7mmHBriPlAbxF5ww5ydqBTa5jS43pnDfQ2AQ5s7Cdqym22zfzQf3E/x2za/+3f3EGI4jfrl83boJN8ZnfNf7o2lK9jGtqOaYIa4g76DeIL3YjnM/vRqWYLfZojVxeL1I/8AokFusv8ANnqdxBhim1zOGbxvPEGrdiL9MHZh0zqTargKjWB5hwxN8GDdqHPna3aVnOt1mOf/AG9TuJPHrNl+hU7iDGNnpgEtfDiDjfzMl0kc7jtWNZ6bajAajtbsC6PSaD9U9azatrsxBA1g/wBQ8Z8txQWW00gyKuLpP9U52BJIxDTqMdCCC0uh7Gh5h0zwgY1DrLdqcyzMEw6CczfzJJJMY6yVOLXQxxz/AOQ8dHm4rEFWnvpd8wj1ZwPAAF27PzXavnIIKDN9YC52IORPJgcCPmuHSsg0x6Z+sEWmvSLHazBj5F4xGQ81R0alMMaHRIwPyRdIBIBkCMQAelArqf8AeP1h2KC00+DemXNILQXyJkRxa4S1Xs3xpaMIId8mQIxjAjEyRsUzKtKeLl3p52YYINto0NIBFVwBAP8ATBpg45RxLa0C0cFrgQ2ADevYQIk8fYtFoq10WsIqxek3Xby58g8KSA0xiSIMGAtrT0hRc5raU4zIFF7BlMkloGqOlBtrM/Up1gU6kGVnAoFQhCATKroCesW0PxjiQNBS7dWs6k0FLKCGuMMz9YrUV2Y69pW5q5LWVwgxUoCWE4BAAKRoSAKRoQIRlz/kVK0n+QmxiOY/l/mpWhArZUjQUNClaECAFLdKkASwghLSmOBWQQo3BBjun+Qo3T/IU7go3BBjGZ6Pd/v7k1wUrhiOkfn+Sa4IIHBMIUzgmEIIoUlIYpIUtFqDZWXJAszr9/fXxM3Di0TEjP8A2nBLQyU8oFJU1ndhHEsclLTfBCDMQhCBr3QJWBKyLY/VP86v55Fi3xxjagkCWUy+OMbUXxxjagKiwK4Wc5w4xtWLVagw4TgFIWJQxA0BPaEoYnhiCKkZc7khvVe/8wshoUFnpuF4kGS9x1ZTdbr9ENWQJ4j1dqB7QpGqME8R6u1ODuQ9XaglCWVGHch6u1Lf5D1dqBxKa5F7kPV2ppdyHq7UDXKJwUhPIertTDPEertQY1oMAH+83rcAeolOcEltpudTe1rTJa4DLMgxr44UrmIMchMIWQWJhYgghTUQje1JTagy6SlUTCOMbU++OMbUCkppRfHGNqbfHGNqDPs75b1KRYdkqCYnPlWYgwrdZmv84TGWJC1rtFDVK3pSQg0PwTynq7EnwUfSPV2LfoQaD4Ld6R6uxL8GO9I7B2LfwiEGg+Dn+kdg7Evwe/0jsb2LfQiEGi8Qf6Z2N7EeIv8ATOxvYt7CIQaLxKp6Z2N7EviVT0zsb2LeQhBo/E6npnY3sS+KVPTOxvYt3CRBpfFKnpu2N7EeKVPTdsb2LdohBpPFKnpu2N7EnilT0zsb2LeJEGk8TqemdjexJ4nU9N2xvYt6hBovEqnpnY3sR4jU9M7G9i3qRBovEH+mdjexJ8Hv9I7G9i38JIQaD4Of6R2N7EfBr/SOwdi38JYQc98GO9I9XYj4Ld6R6uxdBCIQc/8ABR4z1dicNFcc9XYt/CSEGBYbE1hvAY5TJ58uhbCUBKg//9k=",
+    alt: "Pavilion 14 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "14 inch",
+    battery: "10 hours",
+    next_model: null
+  },
+  {
+    id: 13,
+    name: "Spectre x360",
+    brand: "HP",
+    price: 1300,
+    img: "https://maxcom.uz/storage/product/jrxhlXxpGtctpnzbncsaRixDWkcKQf48cvonCafB.jpeg",
+    alt: "Spectre x360 logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "13.3 inch",
+    battery: "12 hours",
+    next_model: null
+  },
+  {
+    id: 14,
+    name: "Envy 13",
+    brand: "HP",
+    price: 1200,
+    img: "data:image/jpeg;base64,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",
+    alt: "Envy 13 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "13.3 inch",
+    battery: "10 hours",
+    next_model: null
+  },
+  {
+    id: 15,
+    name: "Galaxy Book Pro",
+    brand: "Samsung",
+    price: 1100,
+    img: "data:image/jpeg;base64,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",
+    alt: "Galaxy Book Pro logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "13.3 inch",
+    battery: "12 hours",
+    next_model: [
+      { id: 16, name: "Galaxy Book Odyssey" }
+    ]
+  },
+  {
+    id: 16,
+    name: "Galaxy Book Odyssey",
+    brand: "Samsung",
+    price: 1400,
+    img: "data:image/jpeg;base64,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",
+    alt: "Galaxy Book Odyssey logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "10 hours",
+    next_model: null
+  },
+  {
+    id: 17,
+    name: "IdeaPad 3",
+    brand: "Lenovo",
+    price: 700,
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMdbbAxP8SbnRDLHRQ72nMcn8mhfvSvW0FdA&s", 
+    alt: "IdeaPad 3 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "6 hours",
+    next_model: null
+  },
+  {
+    id: 18,
+    name: "Predator Helios 300",
+    brand: "Acer",
+    price: 1500,
+    img: "https://nout.uz/wp-content/uploads/2023/03/predator-300-helios-1.jpg", 
+    alt: "Predator Helios 300 logo",
+    ram: "16 GB",
+    storage: "512 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "6 hours",
+    next_model: null
+  },
+  {
+    id: 19,
+    name: "Swift 3",
+    brand: "Acer",
+    price: 900,
+    img: "https://maxcom.uz/storage/product/iW9RKxCVQVGerRR9GcHhdKtRWlKi9bDasRWHvhlj.jpeg", 
+    alt: "Swift 3 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "14 inch",
+    battery: "10 hours",
+    next_model: null
+  },
+  {
+    id: 20,
+    name: "Aspire 5",
+    brand: "Acer",
+    price: 800,
+    img: "https://icd.uz/upload/iblock/400/1xntvfa76u1fvbhdb2pot0ouinp3c9km.png", 
+    alt: "Aspire 5 logo",
+    ram: "8 GB",
+    storage: "256 GB SSD",
+    screen_size: "15.6 inch",
+    battery: "8 hours",
+    next_model: null
+  }
+];

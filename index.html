@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Shop</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="flex flex-wrap gap-6 items-center justify-center mt-10">
+
+        <input 
+            placeholder="Find laptop..." 
+            type="text" 
+            id="inp" 
+            class="border rounded-md p-3 w-[250px] focus:outline-none focus:ring-2 focus:ring-green-500"
+        >
+
+        <button 
+            id="btn" 
+            class="w-[150px] bg-green-500 text-white p-3 rounded-md hover:bg-green-600 transition"
+        >
+            Search
+        </button>
+
+        <select 
+            id="sort"
+            class="border rounded-md p-3 w-[200px] focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+            <option value="">Sort qilish</option>
+            <option value="price-asc">Narx ↑</option>
+            <option value="price-desc">Narx ↓</option>
+            <option value="az">A-Z</option>
+            <option value="za">Z-A</option>
+        </select>
+
+    </div>
+
+    <div 
+        id="row" 
+        class="mx-auto w-[1100px] flex flex-wrap justify-center gap-5 mt-16"
+    ></div>
+
+    <script type="module" src="js.js"></script>
+
+</body>
+</html>
